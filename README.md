@@ -24,8 +24,8 @@
 
 ### 📌 精选公开仓库
 
-- [agency-agents-myself](https://github.com/17391510061/agency-agents-myself) · 我 Fork 的 AI Agent 角色库，按工程、设计等方向组织角色说明，可用于为不同开发任务挑选合适的助手。
-- [个人主页与贡献图自动化](https://github.com/17391510061/17391510061) · 这个主页本身也是一个小项目，用 SVG 做动态开场，用 GitHub Actions 每天把贡献记录生成贪吃蛇动画。
+- [agency-agents-myself](https://github.com/xyZ-jjjjjooookk/agency-agents-myself) · 我 Fork 的 AI Agent 角色库，按工程、设计等方向组织角色说明，可用于为不同开发任务挑选合适的助手。
+- [个人主页与贡献图自动化](https://github.com/xyZ-jjjjjooookk/xyZ-jjjjjooookk) · 这个主页本身也是一个小项目，用 SVG 做动态开场，用 GitHub Actions 每天把贡献记录生成贪吃蛇动画。
 
 ### 💻 我做过的一些项目
 
