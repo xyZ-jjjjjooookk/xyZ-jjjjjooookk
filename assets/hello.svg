@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="124" viewBox="0 0 880 124" role="img" aria-labelledby="title">
+  <title id="title">你好，我是一名全栈开发工程师。从页面上的一次点击，写到数据库里的最后一行。</title>
+  <style>
+    text { font-family: system-ui, sans-serif; }
+    .cursor { animation: blink 1.15s step-end infinite; }
+    .signal { animation: travel 4s ease-in-out infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes travel { 0%, 15% { transform: translateX(0); } 85%, 100% { transform: translateX(124px); } }
+    @media (prefers-reduced-motion: reduce) { .cursor, .signal { animation: none; } }
+  </style>
+  <rect width="880" height="124" rx="16" fill="#102538"/>
+  <text x="26" y="54" font-size="32" font-weight="700" fill="#f4fafc">你好，我是一名全栈开发工程师</text>
+  <rect class="cursor" x="453" y="31" width="4" height="28" fill="#60dfba"/>
+  <text x="27" y="96" font-size="20" fill="#b9d9e0">从页面上的一次点击，写到数据库里的最后一行。</text>
+  <path d="M678 59h124" stroke="#528696" stroke-width="2"/>
+  <g fill="#102538" stroke="#86bfc8" stroke-width="2"><circle cx="678" cy="59" r="7"/><circle cx="740" cy="59" r="7"/><circle cx="802" cy="59" r="7"/></g>
+  <circle class="signal" cx="678" cy="59" r="5" fill="#60dfba"/>
+  <g fill="#b9d9e0" font-size="13" text-anchor="middle"><text x="678" y="88">UI</text><text x="740" y="88">API</text><text x="802" y="88">DB</text></g>
+</svg>
