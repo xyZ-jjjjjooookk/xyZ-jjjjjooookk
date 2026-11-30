@@ -1,4 +1,4 @@
-![xyZ 的打字机自我介绍：全栈开发工程师，使用 React、Vue、Java 和 Go。](./assets/hello.svg?v=typing-1)
+![xyZ 的打字机自我介绍：全栈开发工程师，使用 React、Vue、Java 和 Go。](https://raw.githubusercontent.com/xyZ-jjjjjooookk/xyZ-jjjjjooookk/beff3e75008893bdc392c464895ead89dc90697f/assets/hello.svg)
 
 我用 Java、Spring 和 Go 写后端，也用 React、Vue 开发前端。我独立构建过全栈项目，从数据库设计、接口实现到页面开发和前后端联调都有实践。做过的项目里，有统一身份认证、支付与权益，也有 AI 模型网关。除了功能实现，我也喜欢顺着一笔真实请求往下看，弄清楚它经过了哪些服务，数据最终落在哪里，出了问题该从哪里查起。
 
